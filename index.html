@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<link rel="icon" type="image/png" href="https://media.discordapp.net/attachments/1431937050248089653/1459185080730910740/6bee381a6a19c5cb8cd82eed31a17c02-fotor-bg-remover-20260109205958.png?ex=69625b81&is=69610a01&hm=90a5ce9f9b259c9f4b68b4677785f01586a2b40409ee845717351ef030cdfe3b&=&format=webp&quality=lossless&width=334&height=350"">
+<meta charset="UTF-8">
+<title>Yun Forum</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Arial Black;
+  background:#0b0b0b;
+  color:#eee;
+  line-height:1.8;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:#111;
+  padding:14px 30px;
+  font-weight:600;
+  z-index:10;
+}
+nav span{color:#9abaff}
+
+/* TOGGLE */
+#toggleCats{
+  position:fixed;
+  right:16px;
+  bottom:16px;
+  background:#161616;
+  color:#9abaff;
+  border:none;
+  padding:10px 16px;
+  border-radius:20px;
+  cursor:pointer;
+  z-index:1000;
+}
+
+/* BANNER */
+#banner{
+  height:360px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+#banner::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to bottom,rgba(0,0,0,.25),#0b0b0b);
+}
+.banner-text{
+  position:absolute;
+  bottom:30px;
+  left:40px;
+}
+.banner-text h1{margin:0;font-size:42px}
+
+/* CONTAINER */
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* CARD */
+.card{
+  background:#161616;
+  border-radius:14px;
+  padding:26px;
+  margin-bottom:26px;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+
+/* TITLE */
+.section-title{
+  color:#9abaff;
+  margin-bottom:14px;
+}
+.section-title::before{content:"📘 "}
+
+/* RULES */
+.rules li{margin-bottom:8px}
+
+/* HACHI */
+.hachi{
+  position:fixed;
+  top:-80px;
+  width:60px;
+  pointer-events:none;
+  animation:fall linear forwards;
+  z-index:999;
+}
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* OC */
+#oc{
+  position:fixed;
+  left:10px;
+  bottom:10px;
+  width:120px;
+  z-index:998;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <span>Yun Forum</span> – Trang chủ
+</nav>
+
+
+<div id="banner">
+  <div class="banner-text">
+    <h1>Yun Forum</h1>
+    <p>Diễn đàn văn bản cộng đồng</p>
+  </div>
+</div>
+
+<!-- GIỚI THIỆU -->
+<div class="card">
+<h2 class="section-title">Giới thiệu Yun Forum</h2>
+
+<h3>Chương 1: Đây là website gì?</h3>
+<p>
+Đây là một website cộng đồng được xây dựng nhằm tạo ra một không gian trực tuyến lành mạnh, thân thiện và lâu dài cho tất cả mọi người. Website là nơi để người dùng giao lưu, chia sẻ suy nghĩ, đăng tải nội dung sáng tạo và thể hiện cá tính riêng. Không chỉ đơn thuần là một trang đọc nội dung, website còn hoạt động như một diễn đàn mở. Mọi thành viên đều được chào đón. Nội dung hướng đến sự tích cực và văn minh. Website giúp kết nối các cá nhân lại với nhau. Đây là nơi lưu trữ câu chuyện và kỷ niệm. Giao diện được thiết kế dễ sử dụng. Website luôn được cải tiến. Đây là một cộng đồng chung.
+</p>
+
+<h3>Chương 2: Website được làm từ công nghệ gì?</h3>
+<p>
+Website này được xây dựng hoàn toàn bằng HTML, CSS và JavaScript. HTML chịu trách nhiệm tạo cấu trúc nội dung chính. CSS được sử dụng để thiết kế giao diện, bố cục và màu sắc. JavaScript giúp website có các hiệu ứng tương tác sinh động. Nhờ HTML, nội dung hiển thị rõ ràng và logic. CSS giúp website có phong cách riêng. JavaScript xử lý các chuyển động, popup và hiệu ứng động. Website không sử dụng PHP trong giai đoạn hiện tại. Điều này giúp website nhẹ và nhanh. Dễ chỉnh sửa và bảo trì. Phù hợp cho website cộng đồng. Hoạt động ổn định trên nhiều trình duyệt. Công nghệ này dễ mở rộng. Dễ nâng cấp trong tương lai. Mang lại trải nghiệm mượt mà. Đây là lựa chọn tối ưu.
+</p>
+
+<h3>Chương 3: Giới thiệu Owner – Yun</h3>
+<p>
+Yun là owner và là người sáng lập website từ những ngày đầu tiên. Yun là người lên ý tưởng tổng thể cho toàn bộ dự án. Yun trực tiếp thiết kế giao diện website. Yun xây dựng nội dung cốt lõi và nội quy. Yun chịu trách nhiệm quản lý cộng đồng. Yun luôn đặt sự ổn định lên hàng đầu. Yun dành nhiều thời gian để phát triển website. Yun lắng nghe ý kiến từ người dùng. Yun liên tục cải tiến chất lượng. Yun là người xử lý sự cố. Yun giữ vai trò trung lập. Yun luôn công bằng. Yun không đặt lợi ích cá nhân lên cộng đồng. Yun coi website là tâm huyết. Yun tổ chức hoạt động cộng đồng. Yun thử nghiệm tính năng mới. Yun đảm bảo website hoạt động liên tục. Yun chịu trách nhiệm cuối cùng. Yun mong muốn phát triển lâu dài. Yun trân trọng mọi đóng góp. Yun coi thành viên là giá trị cốt lõi. Yun luôn tôn trọng cộng đồng. Yun hướng tới môi trường văn minh. Yun giữ chữ tín. Yun không ngừng học hỏi. Yun phát triển cùng website. Yun mong muốn sự bền vững. Yun coi website là ngôi nhà chung. Yun cảm ơn mọi người. Yun luôn đồng hành.
+</p>
+
+<h3>Chương 4: Yun đã làm gì với website?</h3>
+<p>
+Yun xây dựng cấu trúc website từ con số không. Yun thiết kế giao diện tổng thể. Yun viết phần giới thiệu và nội quy. Yun kiểm soát chất lượng nội dung. Yun sửa lỗi và tối ưu hiệu suất. Yun cập nhật giao diện theo thời gian. Yun xây dựng hệ thống quản lý. Yun hỗ trợ thành viên. Yun tổ chức sự kiện. Yun tiếp nhận phản hồi. Yun cải tiến trải nghiệm người dùng. Yun duy trì hoạt động website. Yun đảm bảo sự ổn định. Yun theo dõi sự phát triển. Yun giữ nhịp vận hành.
+</p>
+
+<h3>Chương 5: Tại sao phải nhận Yunvip? (YUNVIP CANCELED)</h3>
+<p>
+Yunvip là tín dụng trang trí dành cho website. Yunvip giúp duy trì giao diện và hiệu ứng. Việc nhận Yunvip là tự nguyện. Yunvip thể hiện sự ủng hộ. Yunvip giúp website phát triển bền vững. Yunvip hỗ trợ tài nguyên. Yunvip giúp mở khóa trang trí. Yunvip dùng minh bạch. Yunvip không bắt buộc. Mục tiêu là cộng đồng.
+</p>
+
+<h3>Chương 6: Về update</h3>
+<p>
+Website sẽ được cập nhật định kỳ. Các bản update giúp sửa lỗi. Update cải thiện giao diện. Update bổ sung tính năng. Update dựa trên góp ý. Website luôn phát triển. Trải nghiệm ngày càng tốt hơn.
+</p>
+
+<h3>Chương 7: Về event</h3>
+<p>
+Website sẽ tổ chức các event cộng đồng. Event giúp gắn kết thành viên. Có thể là mini game. Có thể là hoạt động sáng tác. Event diễn ra công bằng. Mọi người đều tham gia được. Website thêm sôi động.
+</p>
+
+<h3>Chương 8: Liên kết MXH của Yun</h3>
+<p>
+Tik Tok: yunying_matcha123<br>
+Discord: vananh00779<br>
+Facebook: Van Anh
+</p>
+
+<h3>Chương 9: Giải thích về Yun Forum</h3>
+<p>
+Yun Forum là diễn đàn chính của website. Đây là nơi thảo luận và trao đổi. Người dùng có thể đăng bài. Có thể bình luận. Nội dung được phân loại rõ ràng. Forum giúp tìm kiếm dễ dàng. Forum lưu trữ nội dung lâu dài. Forum khuyến khích văn minh. Mọi bài viết đều tuân thủ nội quy. Forum là trung tâm cộng đồng. Forum kết nối thành viên. Forum phản ánh sự phát triển. Forum luôn được cải tiến. Forum mang giá trị lâu dài. Forum là nền tảng cốt lõi.
+</p>
+
+<h3>Chương 10: Gửi lời tạm biệt</h3>
+<p>
+Cảm ơn bạn đã đọc phần giới thiệu này. Cảm ơn bạn đã ghé thăm website. Hy vọng bạn có trải nghiệm tích cực. Mong bạn sẽ gắn bó lâu dài. Website luôn chào đón bạn. Chúc bạn nhiều niềm vui. Hẹn gặp lại tại Yun Forum.
+</p>
+
+</div>
+
+<!-- NOI QUY -->
+<div class="card">
+<h2 class="section-title">Nội quy Yun Forum</h2>
+<ol class="rules">
+<li>Tôn trọng tất cả mọi người.</li>
+<li>Không công kích cá nhân.</li>
+<li>Không ngôn từ thù ghét.</li>
+<li>Không spam.</li>
+<li>Nội dung văn minh.</li>
+<li>Không chia sẻ thông tin riêng tư.</li>
+<li>Không vi phạm pháp luật.</li>
+<li>Không quảng cáo trái phép.</li>
+<li>Tôn trọng bản quyền.</li>
+<li>Không gây tranh cãi tiêu cực.</li>
+<li>Không lan truyền tin giả.</li>
+<li>Không phá hoại không gian chung.</li>
+<li>Không lợi dụng website.</li>
+<li>Giữ thái độ lịch sự.</li>
+<li>Tôn trọng ý kiến khác biệt.</li>
+<li>Nội dung rõ ràng.</li>
+<li>Không dùng từ tục tĩu.</li>
+<li>Không kích động mâu thuẫn.</li>
+<li>Không gây ảnh hưởng người khác.</li>
+<li>Nội quy có thể cập nhật vào lần sau!</li>
+</ol>
+</div>
+
+</div>
+
+<!-- OC -->
+<img id="oc" src="https://media.discordapp.net/attachments/1431937050248089653/1457219000147906692/Khong_Co_Tieu_e15_20260104104541.png?ex=6961cbf3&is=69607a73&hm=660ce66662495f1b07e3e62761635fadccf641a2a135f0058c55759fcceaaa5a&=&format=webp&quality=lossless&width=552&height=552">
+
+<script>
+/* BANNER TIME */
+const h=new Date().getHours();
+const banner=document.getElementById("banner");
+if(h>=6&&h<17){
+ banner.style.backgroundImage="url('https://i.pinimg.com/736x/8d/23/2e/8d232ec4cf96ec7304888887659119fb.jpg')";
+}else if(h>=17&&h<19){
+ banner.style.backgroundImage="url('https://i.pinimg.com/736x/21/77/d5/2177d5d7f4969f0ddc25eb3683994527.jpg')";
+}else{
+ banner.style.backgroundImage="url('https://i.pinimg.com/736x/a7/5e/b2/a75eb2892af2b97d93ac2829efdc45d9.jpg')";
+}
+
+/* HACHI TOGGLE */
+let catOn=true;
+const btn=document.getElementById("toggleCats");
+function spawnHachi(){
+ if(!catOn) return;
+ const img=document.createElement("img");
+ img.src="https://media.tenor.com/F9fPNTlsf0wAAAAj/hachiware.gif";
+ img.className="hachi";
+ img.style.left=Math.random()*100+"vw";
+ img.style.animationDuration=6+Math.random()*6+"s";
+ document.body.appendChild(img);
+ setTimeout(()=>img.remove(),12000);
+}
+setInterval(spawnHachi,800);
+
+</script>
+
+</body>
+</html>
